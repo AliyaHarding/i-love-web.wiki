@@ -12,7 +12,7 @@
 - Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?
 - Je hebt zelf ook feedback gegeven. Had de ander hier wat aan? Wat zou je de volgende keer anders kunnen doen?
 
-- [ ] Heb je al feedback van de opdrachtgever op je debriefing en heb je de feedback verwerkt? Dan kan je de DoD over de briefing/debriefing toevoegen aan portflow. 
+- [x] Heb je al feedback van de opdrachtgever op je debriefing en heb je de feedback verwerkt? Dan kan je de DoD over de briefing/debriefing toevoegen aan portflow. 
 
 
 
