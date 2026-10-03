@@ -12,7 +12,7 @@
 - Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?
 - Je hebt zelf ook feedback gegeven. Had de ander hier wat aan? Wat zou je de volgende keer anders kunnen doen?
 
-- [x] Heb je al feedback van de opdrachtgever op je debriefing en heb je de feedback verwerkt? Dan kan je de DoD over de briefing/debriefing toevoegen aan portflow. 
+- [ ] Heb je al feedback van de opdrachtgever op je debriefing en heb je de feedback verwerkt? Dan kan je de DoD over de briefing/debriefing toevoegen aan portflow. 
 
 
 
@@ -36,7 +36,7 @@
 - Welke Lay-out Modes gebruik je al regelmatig? En met welke wil je nog meer oefenen?
 - Welke feedback heb je gekregen over Mobile-First werken?
 
-- [ ] Heb je de **9 basis layouts** voltooid? Dan kan je de DoD over de 9 basis layouts toevoegen aan Portflow. Als je (een deel van) de **advanced layouts** hebt gemaakt, dan kan je een *tweede DoD* toevoegen aan Portflow.
+- [x] Heb je de **9 basis layouts** voltooid? Dan kan je de DoD over de 9 basis layouts toevoegen aan Portflow. Als je (een deel van) de **advanced layouts** hebt gemaakt, dan kan je een *tweede DoD* toevoegen aan Portflow.
 
 
 
